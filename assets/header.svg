@@ -1,76 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-labelledby="t d">
-  <title id="t">Bernardo Ávila — Backend developer</title>
-  <desc id="d">Animation: a request travels through the api, the service layer and the database, and returns as 200 OK.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Bernardo Ávila — Backend Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#161b22"/>
-      <stop offset="1" stop-color="#0d1117"/>
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#58a6ff" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
-    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.75" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0.85"/>
+    </radialGradient>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="l1"><rect x="80" y="196" width="0" height="26"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;470;470;0;0" keyTimes="0;0.14;0.9;0.92;1"/></rect></clipPath>
+    <clipPath id="l2"><rect x="80" y="222" width="0" height="26"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;470;470;0;0" keyTimes="0;0.2;0.27;0.9;0.92;1"/></rect></clipPath>
+    <clipPath id="l3"><rect x="80" y="248" width="0" height="26"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;470;470;0;0" keyTimes="0;0.42;0.55;0.9;0.92;1"/></rect></clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="879" height="189" rx="10" fill="url(#bg)" stroke="#21262d"/>
+  <!-- background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)" opacity="0.6"/>
+  <rect width="1200" height="320" rx="14" fill="url(#fade)"/>
 
-  <rect x="40" y="0.5" width="300" height="1.5" fill="url(#accent)">
-    <animate attributeName="x" values="-260;880" dur="9s" repeatCount="indefinite"/>
-  </rect>
+  <!-- name + role -->
+  <g font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+    <text x="60" y="92" font-size="46" font-weight="700" fill="#e6edf3">Bernardo Ávila</text>
+    <text x="62" y="132" font-size="22" font-weight="600" fill="#3fb950" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace">&gt; backend developer<tspan fill="#3fb950"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>_</tspan></text>
+  </g>
 
-  <!-- identity -->
-  <text x="44" y="74" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.4">Bernardo Ávila</text>
-  <text x="46" y="104" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Backend developer · Azores, Portugal</text>
-  <text x="46" y="134" fill="#58a6ff" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.6">Java · Spring Boot · PostgreSQL</text>
+  <!-- terminal -->
+  <g>
+    <rect x="60" y="160" width="510" height="122" rx="10" fill="#0b0f14" stroke="#30363d"/>
+    <circle cx="80" cy="177" r="5" fill="#f85149"/>
+    <circle cx="97" cy="177" r="5" fill="#d29922"/>
+    <circle cx="114" cy="177" r="5" fill="#3fb950"/>
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15">
+      <text x="80" y="214" fill="#8b949e" clip-path="url(#l1)"><tspan fill="#3fb950">$</tspan> curl -X POST /api/bookings</text>
+      <text x="80" y="240" fill="#8b949e" clip-path="url(#l2)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#3fb950">201 Created</tspan>  · 18ms</text>
+      <text x="80" y="266" fill="#8b949e" clip-path="url(#l3)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#d29922">409 Conflict</tspan> · slot already booked</text>
+    </g>
+  </g>
 
-  <!-- ── request path ── -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <!-- links -->
+  <g stroke-width="2" fill="none" stroke-dasharray="6 6">
+    <path d="M760 160H832" stroke="#30363d"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></path>
+    <path d="M942 160H1012" stroke="#30363d"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></path>
+  </g>
 
-    <line x1="498" y1="95" x2="822" y2="95" stroke="#21262d" stroke-width="1"/>
+  <!-- client -->
+  <g>
+    <rect x="652" y="122" width="104" height="68" rx="8" fill="#0b0f14" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="662" y="132" width="84" height="48" rx="3" fill="#0d1d33"/>
+    <path d="M672 146l8 6-8 6" stroke="#58a6ff" stroke-width="2" fill="none"/>
+    <rect x="686" y="155" width="18" height="3" fill="#58a6ff"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="694" y="190" width="20" height="10" fill="#30363d"/>
+    <rect x="678" y="200" width="52" height="5" rx="2" fill="#30363d"/>
+  </g>
 
-    <!-- pulse rings -->
-    <circle cx="560" cy="95" r="7" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0">
-      <animate attributeName="r" values="7;7;20;20" keyTimes="0;0.14;0.27;1" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.5;0;0" keyTimes="0;0.14;0.27;1" dur="6s" repeatCount="indefinite"/>
+  <!-- api servers -->
+  <g>
+    <g>
+      <rect x="836" y="94" width="102" height="40" rx="6" fill="#0b0f14" stroke="#a371f7" stroke-width="2"/>
+      <path d="M848 108h40M848 120h28" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="916" cy="114" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.2;1" dur="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="926" cy="114" r="4" fill="#a371f7"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/></circle>
+    </g>
+    <g>
+      <rect x="836" y="140" width="102" height="40" rx="6" fill="#0b0f14" stroke="#a371f7" stroke-width="2"/>
+      <path d="M848 154h40M848 166h28" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="916" cy="160" r="4" fill="#3fb950"><animate attributeName="opacity" values="0.2;1;0.2" dur="0.7s" repeatCount="indefinite"/></circle>
+      <circle cx="926" cy="160" r="4" fill="#a371f7"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <g>
+      <rect x="836" y="186" width="102" height="40" rx="6" fill="#0b0f14" stroke="#a371f7" stroke-width="2"/>
+      <path d="M848 200h40M848 212h28" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="916" cy="206" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="926" cy="206" r="4" fill="#a371f7"><animate attributeName="opacity" values="0.2;1;0.2" dur="0.8s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+
+  <!-- database -->
+  <g>
+    <path d="M1016 112v96c0 12 28 22 62 22s62-10 62-22v-96" fill="#0b0f14" stroke="#3fb950" stroke-width="2"/>
+    <path d="M1016 144c0 12 28 22 62 22s62-10 62-22M1016 176c0 12 28 22 62 22s62-10 62-22" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.6"/>
+    <ellipse cx="1078" cy="112" rx="62" ry="22" fill="#0f2a17" stroke="#3fb950" stroke-width="2">
+      <animate attributeName="fill" values="#0f2a17;#0f2a17;#2ea043;#0f2a17;#0f2a17" keyTimes="0;0.38;0.43;0.52;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- labels -->
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#6e7681" text-anchor="middle">
+    <text x="704" y="228">client</text>
+    <text x="887" y="250">api</text>
+    <text x="1078" y="256">database</text>
+  </g>
+
+  <!-- packets: request (blue) and response (green), 4s cycle -->
+  <g filter="url(#glow)">
+    <circle r="5" fill="#58a6ff" opacity="0">
+      <animateMotion path="M760 154H832" dur="4s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.18;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.18;0.19;1" dur="4s" begin="0s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="660" cy="95" r="7" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0">
-      <animate attributeName="r" values="7;7;20;20" keyTimes="0;0.30;0.43;1" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.5;0;0" keyTimes="0;0.30;0.43;1" dur="6s" repeatCount="indefinite"/>
+    <circle r="5" fill="#58a6ff" opacity="0">
+      <animateMotion path="M942 154H1012" dur="4s" begin="0.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.18;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.18;0.19;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="760" cy="95" r="7" fill="none" stroke="#3fb950" stroke-width="1" opacity="0">
-      <animate attributeName="r" values="7;7;20;20" keyTimes="0;0.46;0.59;1" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.5;0;0" keyTimes="0;0.46;0.59;1" dur="6s" repeatCount="indefinite"/>
+    <circle r="5" fill="#3fb950" opacity="0">
+      <animateMotion path="M1012 166H942" dur="4s" begin="2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.18;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.18;0.19;1" dur="4s" begin="2s" repeatCount="indefinite"/>
     </circle>
-
-    <!-- nodes -->
-    <circle cx="560" cy="95" r="7" fill="#0d1117" stroke="#30363d" stroke-width="1.5">
-      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#30363d;#30363d" keyTimes="0;0.12;0.16;0.26;0.32;1" dur="6s" repeatCount="indefinite"/>
+    <circle r="5" fill="#3fb950" opacity="0">
+      <animateMotion path="M832 166H760" dur="4s" begin="2.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.18;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.18;0.19;1" dur="4s" begin="2.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="660" cy="95" r="7" fill="#0d1117" stroke="#30363d" stroke-width="1.5">
-      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#30363d;#30363d" keyTimes="0;0.28;0.32;0.42;0.48;1" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="760" cy="95" r="7" fill="#0d1117" stroke="#30363d" stroke-width="1.5">
-      <animate attributeName="stroke" values="#30363d;#30363d;#3fb950;#3fb950;#30363d;#30363d" keyTimes="0;0.44;0.48;0.58;0.64;1" dur="6s" repeatCount="indefinite"/>
-    </circle>
-
-    <text x="560" y="126" text-anchor="middle" fill="#6e7681" font-size="10.5" letter-spacing="0.4">api</text>
-    <text x="660" y="126" text-anchor="middle" fill="#6e7681" font-size="10.5" letter-spacing="0.4">service</text>
-    <text x="760" y="126" text-anchor="middle" fill="#6e7681" font-size="10.5" letter-spacing="0.4">db</text>
-
-    <!-- the request -->
-    <circle cy="95" r="4.5" fill="#58a6ff">
-      <animate attributeName="cx" values="505;505;560;560;660;660;760;760;505;505" keyTimes="0;0.04;0.14;0.20;0.30;0.36;0.46;0.56;0.74;1" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.80;0.86;1" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#58a6ff;#58a6ff;#3fb950;#3fb950" keyTimes="0;0.50;0.58;1" dur="6s" repeatCount="indefinite"/>
-    </circle>
-
-    <text x="660" y="64" text-anchor="middle" fill="#3fb950" font-size="11" opacity="0">
-      200 OK
-      <animate attributeName="opacity" values="0;0;0.9;0.9;0;0" keyTimes="0;0.58;0.64;0.78;0.84;1" dur="6s" repeatCount="indefinite"/>
-    </text>
-
   </g>
 </svg>
-
