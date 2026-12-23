@@ -38,9 +38,9 @@
     <circle cx="97" cy="177" r="5" fill="#d29922"/>
     <circle cx="114" cy="177" r="5" fill="#3fb950"/>
     <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15">
-      <text x="80" y="214" fill="#8b949e" clip-path="url(#l1)"><tspan fill="#3fb950">$</tspan> curl -X POST /api/bookings</text>
-      <text x="80" y="240" fill="#8b949e" clip-path="url(#l2)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#3fb950">201 Created</tspan>  · 18ms</text>
-      <text x="80" y="266" fill="#8b949e" clip-path="url(#l3)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#d29922">409 Conflict</tspan> · slot already booked</text>
+      <text x="80" y="214" fill="#8b949e" clip-path="url(#l1)"><tspan fill="#3fb950">$</tspan> curl -X POST /events/7/attendance</text>
+      <text x="80" y="240" fill="#8b949e" clip-path="url(#l2)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#3fb950">200 OK</tspan> · status: present</text>
+      <text x="80" y="266" fill="#8b949e" clip-path="url(#l3)"><tspan fill="#58a6ff">←</tspan> <tspan fill="#3fb950">200 OK</tspan> · <tspan fill="#d29922">waitlisted: true</tspan></text>
     </g>
   </g>
 
